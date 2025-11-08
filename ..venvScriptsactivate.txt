@@ -1,0 +1,5 @@
+.\.venv\Scripts\activate
+
+cd C:\Users\MSI THIN\PycharmProjects\saham_dashboard
+
+streamlit run app.py
